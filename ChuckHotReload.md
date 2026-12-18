@@ -1,4 +1,4 @@
-`ChuckHotReload` is a small GDScript node that reruns your ChucK programs while your game is running. Edit a `.ck` file, save it, and hear the change without restarting the game.
+_ChuckHotReload_ is a small GDScript node that reruns your ChucK programs while your game is running. Edit a `.ck` file, save it, and hear the change without restarting the game.
 
 It is **debug-only**: in release builds the node disables itself and does nothing.
 
